@@ -1,0 +1,3 @@
+Measures the fact that there exists only a limited maximum amount of economic goods of a certain kind and type. In general, they fall within one of the categories very common-, common-, uncommon-, rare- and legendary quality. There might however be some items of an extraordinary quality, but they are limited to some exceptional cases like when the narrator or a specific adventure asks for it.
+
+The quality level expresses the rarity of an item in measurable numbers from 0 (very common) to 10 (legendary). Any exceptional item of less or better quality is of an equivalent lower or higher level
