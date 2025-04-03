@@ -1,0 +1,1 @@
+Reflects a character’s advancement and progression in a measurable kind. This value is also called level. The level of a character corresponds to the accumulated values ​​of their attributes proficiency level, but at least 1
