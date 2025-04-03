@@ -1,0 +1,1 @@
+Provide different categories, like an item’s origin, class, age or professions or other permanent properties that do not change under any circumstances. They are permanent to a given type of item. They usually do not have any restrictions but are limited in some exceptional cases like when the narrator or a specific adventure asks for it
