@@ -1,0 +1,3 @@
+Reflects a character’s financial well-being. Wealth appears in many forms and currencies like digital credits, coins, gemstones, trade goods, art objects, animals, and property. Those items are the foundation of the default monetary system
+
+It is however entirely at the narrator's discretion which currency system the game world has, how and which goods can be traded and under what circumstances a value chain can be used to obtain currency and other valuable material
