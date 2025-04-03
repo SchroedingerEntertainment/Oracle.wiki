@@ -1,0 +1,5 @@
+Are static and dynamic effects caused by a character’s attributes, characteristics and classifications but also skills, advanced mental powers, items and potential other circumstances, that provide additional numbers added to a character’s dice rolls when performing a check or an attack roll. They can however also have influence on a character's attributes, their characteristics, classifications and other physical and mental traits.
+
+Bonuses can be added to a character’s die rolls, attributes, their characteristics, classifications and other physical and mental traits only once. They might however be modified occasionally, before being applied. If a circumstance would add a bonus more than once and one of those bonuses is modified, the modified bonus is preferred and then still added only once.
+
+If a circumstance would add a bonus more than once and more than one of those bonuses are modified, the bonus is modified applying all modifications in arithmetic correlating order (multiplication, division, addition then subtraction) and then still added only once
