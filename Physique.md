@@ -1,0 +1,1 @@
+Is the general physical condition of a character in case of weight and size. They usually fall within one of 3 categories based on their height and weight.  This determines whether a character can force themselves through an opening or push another character using their stature, but also how far a character can jump or be hit in combat
