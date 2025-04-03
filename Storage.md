@@ -1,0 +1,3 @@
+A character’s storage is a special section for them to keep items they cannot currently carry.  This can be the case when a character currently has no use for an item or if it would exceed their carrying capacity, determined by the amount of that character’s item slots.
+
+Items within a character’s storage are accessible on a rest only but their usage might be limited in some exceptional cases like when the narrator or a specific adventure asks for it. Single-use items with the “consumable” characteristic are discarded from a character’s storage after they have been activated
