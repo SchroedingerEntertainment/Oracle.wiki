@@ -1,0 +1,5 @@
+Every table will have a group of players who explore the world that lies before you with their characters and go on epic adventures while one person is considered to tell the story and illuminate the world with places and characters for them to meet and explore. That person is not wholly responsible for the fiction but rather presents the reality of the world so that players can make choices, and determine the outcome of the results that arise from their decisions.
+
+The game functions primarily as a conversation in which ideas, information, actions, and dialogue are exchanged between you and your group until a situation arises where the outcome is unclear. When dice are rolled to determine that outcome, the result helps ascertain whether the player will achieve what they want and if it comes at a cost.
+
+The rules and mechanics provided are meant to work for you, the narrator and the group. Anything may be adapted, modified, or omitted based on the needs of the table and their desires. Within this you may always choose to customize the world to see fit for your creations and have this serving as a foundation for your adventures
