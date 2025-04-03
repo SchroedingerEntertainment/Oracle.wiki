@@ -1,0 +1,3 @@
+The inventory is the section of a character to carry additional items they might need on their journey. It has nearly unlimited space but is restricted to items without the “equipment” characteristic written to them. Items with that specific characteristic might only either stay in a character’s item or equipment slots, or their storage.
+
+Items within a character’s inventory are always accessible to use at all times but their usage might be limited in some exceptional cases like when the narrator or a specific adventure asks for it. Single-use items with the “consumable” characteristic are discarded from a character’s inventory after they have been activated
