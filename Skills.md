@@ -1,0 +1,7 @@
+Represent a specific knowledge and a character’s level of proficiency and practice. They are mostly common to all characters, except for skills provided by a certain characteristic or classification.
+
+Skills may be separated into 10 levels of proficiency and provide 10 levels of practice. The level of proficiency increases after a rest, for each 10 levels of practice the character gained on a certain skill. If you do, those levels of practice are discarded. Every other skill remains unchanged. A skill reaching the greatest possible level of proficiency counts as mastered. A mastered skill can not get any more proficiency. Any exceeding proficiency is discarded.
+
+A skill’s practice level is increased whenever that skill is used in a meaningful way, and their practice condition is met. Whenever a die roll is involved, the die must show at least a natural 7 without any bonuses applied on a d20 die, in order to increase the skill’s practice level. It is up to the narrator to indicate such an increase.
+
+Bonuses applied to skills, not their rolls, always apply to that skill’s proficiency level. They count as if the skill has had their proficiency level increased. It is decreased by the same amount whenever those bonuses stop working
