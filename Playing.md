@@ -1,0 +1,3 @@
+The game provides different aspects of interaction between players and the environment. While it provides turn-based combat, non-combat situations are usually in real-time exploration mode, where players can freely interact, move their characters and explore the environment. When a combat encounter or an environmental effect occurs, the game transitions into turn-based mode, allowing players to strategically plan their actions. 
+
+The group can decide to run the game in real-time or turn-based mode when applicable. The game mode and interactions might however be limited in some exceptional cases like when the narrator or a specific adventure asks for it
