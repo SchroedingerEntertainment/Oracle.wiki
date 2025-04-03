@@ -1,0 +1,3 @@
+Represent a common kind of skills or knowledge and a character’s level of proficiency and practice. They are basically available to every character, regardless of if they are player or non-player characters, their characteristics or classification; and form the base for actions that can be carried out in the game world. Those skills are less specialized and their effect however usually takes place in close coordination with the narrator.
+
+Skill groups are a summary of certain thematically relevant skills for a specific category or archetype. They however have no influence on how characters interact with their environment, objects and other characters using certain skills included. They only serve to simplify the game
