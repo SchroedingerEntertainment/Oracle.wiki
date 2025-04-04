@@ -8,7 +8,7 @@ Mounts however can be controlled if they are able to accept a rider only. Domest
 
 <hr/>
 
-Commanding
+## Commanding
 
 A character can handle their companions as a bonus action. To do so, they must succeed on a command check. The character adds its own charisma modifier to the roll. The difficulty class of this check is usually equal to 10 plus the greatest modifier provided by an authority talent among companion’s controlled by that character, and potential other bonuses. The difficulty class might however be changed in some exceptional cases like when the narrator or a specific adventure asks for it. 
 
